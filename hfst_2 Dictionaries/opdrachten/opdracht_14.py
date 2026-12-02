@@ -28,3 +28,17 @@ laptop_config = {
     "supplier": "???",
     "supplier_2": {"id": 1, "name": "SignPost"}
 }
+
+
+laptop_config["assigned_to"]["created_at"]["date"] = "2021-11-09"
+print(laptop_config["assigned_to"]["created_at"]["date"])
+
+laptop_config["supplier"] = laptop_config.pop("supplier_2")
+print(laptop_config["supplier"])
+
+for sleutels, waardes in laptop_config.items():
+    if type(waardes) == dict:
+        for sub_sleutel, sub_waarde in waardes.items():
+            if sub_sleutel == "id":
+                print(sub_waarde)
+

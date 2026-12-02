@@ -1,11 +1,24 @@
-import requests
+import requests, json
 
-url = "https://v2.jokeapi.dev/joke/Programming?safe-mode"
-response_json = requests.get(url).json() # Haal JSON uit response.
+url = "https://v2.jokeapi.dev/joke/Christmas?safe-mode&amount=3"
 
-# Bepaal of de grap uit 1 of 2 delen bestaat.
-if ("joke" in response_json):
-    print(response_json["joke"])     # De grap
-else:
-    print(response_json["setup"])    # De setup
-    print(response_json["delivery"]) # De punchline
+response_json = requests.get(url).json()
+teller = 0
+
+
+with open(r"hfst_4 API\oefenmee\oefening_5.json", "w") as fp:
+    json.dump(response_json, fp)
+
+for grap in response_json["jokes"]:
+    teller = teller + 1
+    print(f'grap {teller} ...')
+
+    if "joke" in grap:
+        print(grap["joke"])
+        
+    else:
+
+        print(grap["setup"])
+        print(grap["delivery"])
+
+

@@ -1,9 +1,9 @@
 # # Gebruik een zelfgemaakte dictionary (of onderstaande).
-# fruitmand = { # Sleutel is fruit, element is aantal
-#     "appel": 5,
-#     "banaan": 3,
-#     "kers": 50
-# }
+fruitmand = { # Sleutel is fruit, element is aantal
+    "appel": 5,
+    "banaan": 3,
+    "kers": 50
+}
 
 # Oefen mee 4
 # Maak een bestand oefenmee_4.py aan. Kies zelf of je commentaar schrijft bij de code.
@@ -19,10 +19,9 @@
 #         input
 # print
 fruit_gevr = input("Welke soort fruit zoek je: ")
-for 
-    if 
-    print("aantal")
-
+if fruit_gevr in fruitmand:
+    print(f"Aantal {fruit_gevr} in mand: {fruitmand[fruit_gevr]} ")
+    
 
 # Niveau 2
 # Een gebruiker kan opgeven wat deze wilt. Volgende situatie kan momenteel dus ook optreden.
@@ -43,3 +42,9 @@ for
 #         input
 # print
         
+fruit_gevr = input("Welke soort fruit zoek je: ")
+if fruit_gevr in fruitmand:
+    print(f"Aantal {fruit_gevr} in mand: {fruitmand[fruit_gevr]} ")
+else:
+    print(f"kon {fruit_gevr} niet vinden in de fruitmand")
+    

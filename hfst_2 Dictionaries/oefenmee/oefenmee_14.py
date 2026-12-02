@@ -21,5 +21,21 @@ spelinfo = {
             'wapen': 'boog',
             'goud': 9999999999
         }
+
     }
 }
+
+
+# print(spelinfo['speler2']['naam'], spelinfo['speler1']['positie'], spelinfo['speler2']['inventaris']['wapen'])
+
+
+
+
+
+spelinfo['speler2']['inventaris']['goud'] = 0
+spelinfo['speler1']['hacker'] = False
+spelinfo['speler2']['hacker'] = True
+spelinfo['speler1']['inventaris']['pantsering'] =  'schild'
+
+print(spelinfo)
+

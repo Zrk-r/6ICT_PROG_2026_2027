@@ -11,3 +11,17 @@ scores = [
     [ 7, 6, 5 ],                    # Life
     [ 6, 5, 6, 6 ]                  # Different
 ] 
+
+filmscores = {
+
+}
+
+print('Overzicht met gemiddelde scores per film...')
+for index, film in enumerate(films):
+    filmscores[film] = scores[index]
+
+    gemiddeld = sum(scores[index]) / len(scores[index])
+    gemiddeld = round(gemiddeld, 1)
+    print(f'   - {film}: {gemiddeld}')
+
+print(filmscores)

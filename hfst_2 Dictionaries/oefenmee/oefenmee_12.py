@@ -6,4 +6,10 @@ taal_aandeel = {} # Zet lege dict klaar.
 for index, taal in enumerate(talen): # Overloop een van de lijsten.
     # Haal correcte element uit andere lijst op.
     # Voeg taal: aandeel toe aan dictionary.
+
+    taal_aandeel[taal] = aandelen[index]
     pass
+
+print(taal_aandeel)
+
+
